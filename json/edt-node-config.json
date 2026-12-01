@@ -1,0 +1,320 @@
+{
+    "节点配置模板": [
+        {
+            "id": 1,
+            "name": "VLESS + WS + TLS",
+            "特点描述": "默认节点配置",
+            "主观评分": 3,
+            "标签": [
+                "VLESS",
+                "WS",
+                "TLS"
+            ],
+            "config": {
+                "ALPN": "",
+                "ECH": false,
+                "Fingerprint": "chrome",
+                "协议类型": "vless",
+                "传输协议": "ws",
+                "跳过证书验证": false,
+                "连接复用": {
+                    "启用": false
+                }
+            }
+        },
+        {
+            "id": 2,
+            "name": "VLESS + WS + TLS + ECH",
+            "特点描述": "默认节点配置",
+            "主观评分": 3.5,
+            "标签": [
+                "VLESS",
+                "WS",
+                "TLS",
+                "ECH"
+            ],
+            "config": {
+                "ALPN": "",
+                "ECH": true,
+                "Fingerprint": "chrome",
+                "协议类型": "vless",
+                "传输协议": "ws",
+                "跳过证书验证": false,
+                "连接复用": {
+                    "启用": false
+                }
+            }
+        },
+        {
+            "id": 3,
+            "name": "Trojan + WS + TLS",
+            "特点描述": "基础节点配置，更适用苹果系客户端",
+            "主观评分": 3,
+            "标签": [
+                "Trojan",
+                "WS",
+                "TLS"
+            ],
+            "config": {
+                "ALPN": "",
+                "ECH": false,
+                "Fingerprint": "chrome",
+                "协议类型": "trojan",
+                "传输协议": "ws",
+                "跳过证书验证": false,
+                "连接复用": {
+                    "启用": false
+                }
+            }
+        },
+        {
+            "id": 4,
+            "name": "Trojan + WS + TLS + ECH",
+            "特点描述": "基础节点配置，更适用苹果系客户端",
+            "主观评分": 3.5,
+            "标签": [
+                "Trojan",
+                "WS",
+                "TLS",
+                "ECH"
+            ],
+            "config": {
+                "ALPN": "",
+                "ECH": true,
+                "Fingerprint": "chrome",
+                "协议类型": "trojan",
+                "传输协议": "ws",
+                "跳过证书验证": false,
+                "连接复用": {
+                    "启用": false
+                }
+            }
+        },
+        {
+            "id": 5,
+            "name": "Shadowsocks + WS + noTLS",
+            "特点描述": "无视TLS阻断",
+            "主观评分": 3.5,
+            "标签": [
+                "Shadowsocks",
+                "WS",
+                "noTLS"
+            ],
+            "config": {
+                "ALPN": "",
+                "ECH": false,
+                "Fingerprint": "chrome",
+                "协议类型": "ss",
+                "传输协议": "ws",
+                "跳过证书验证": false,
+                "连接复用": {
+                    "启用": false
+                },
+                "SS": {
+                    "TLS": false,
+                    "加密方式": "aes-128-gcm"
+                }
+            }
+        },
+        {
+            "id": 6,
+            "name": "VLESS + XHTTP + h2 + 连接复用",
+            "特点描述": "高性能连接复用",
+            "主观评分": 4.5,
+            "标签": [
+                "VLESS",
+                "XHTTP",
+                "h2",
+                "连接复用"
+            ],
+            "config": {
+                "ALPN": "h2",
+                "ECH": false,
+                "Fingerprint": "chrome",
+                "协议类型": "vless",
+                "传输协议": "xhttp",
+                "跳过证书验证": false,
+                "连接复用": {
+                    "xmux": {
+                        "maxConnections": 4,
+                        "maxConcurrency": 0,
+                        "cMaxReuseTimes": 0,
+                        "hMaxRequestTimes": 0,
+                        "hMaxReusableSecs": 3600,
+                        "hKeepAlivePeriod": 0
+                    },
+                    "启用": true
+                },
+                "SS": {
+                    "TLS": false,
+                    "加密方式": "aes-128-gcm"
+                }
+            }
+        },
+        {
+            "id": 7,
+            "name": "VLESS + XHTTP + ECH + h2 + 连接复用",
+            "特点描述": "高性能连接复用",
+            "主观评分": 4.5,
+            "标签": [
+                "VLESS",
+                "XHTTP",
+                "h2"
+            ],
+            "config": {
+                "ALPN": "h2",
+                "ECH": true,
+                "Fingerprint": "chrome",
+                "协议类型": "vless",
+                "传输协议": "xhttp",
+                "跳过证书验证": false,
+                "连接复用": {
+                    "xmux": {
+                        "maxConnections": 4,
+                        "maxConcurrency": 0,
+                        "cMaxReuseTimes": 0,
+                        "hMaxRequestTimes": 0,
+                        "hMaxReusableSecs": 3600,
+                        "hKeepAlivePeriod": 0
+                    },
+                    "启用": true
+                },
+                "SS": {
+                    "TLS": false,
+                    "加密方式": "aes-128-gcm"
+                }
+            }
+        },
+        {
+            "id": 8,
+            "name": "VLESS + XHTTP + h3 + 连接复用",
+            "特点描述": "UDP协议，无阻断",
+            "主观评分": 4.5,
+            "标签": [
+                "VLESS",
+                "XHTTP",
+                "UDP",
+                "h3",
+                "连接复用"
+            ],
+            "config": {
+                "ALPN": "h3",
+                "ECH": false,
+                "Fingerprint": "chrome",
+                "协议类型": "vless",
+                "传输协议": "xhttp",
+                "跳过证书验证": false,
+                "连接复用": {
+                    "xmux": {
+                        "maxConnections": 4,
+                        "maxConcurrency": 0,
+                        "cMaxReuseTimes": 0,
+                        "hMaxRequestTimes": 0,
+                        "hMaxReusableSecs": 3600,
+                        "hKeepAlivePeriod": 0
+                    },
+                    "启用": true
+                },
+                "SS": {
+                    "TLS": false,
+                    "加密方式": "aes-128-gcm"
+                }
+            }
+        },
+        {
+            "id": 9,
+            "name": "VLESS + XHTTP",
+            "特点描述": "UDP协议，无阻断",
+            "主观评分": 4,
+            "标签": [
+                "VLESS",
+                "XHTTP"
+            ],
+            "config": {
+                "ALPN": "",
+                "ECH": false,
+                "Fingerprint": "chrome",
+                "协议类型": "vless",
+                "传输协议": "xhttp",
+                "跳过证书验证": false,
+                "连接复用": {
+                    "启用": false
+                },
+                "SS": {
+                    "TLS": false,
+                    "加密方式": "aes-128-gcm"
+                }
+            }
+        },
+        {
+            "id": 10,
+            "name": "VLESS + XHTTP + ECH",
+            "特点描述": "UDP协议，无阻断",
+            "主观评分": 4.5,
+            "标签": [
+                "VLESS",
+                "XHTTP",
+                "ECH"
+            ],
+            "config": {
+                "ALPN": "",
+                "ECH": true,
+                "Fingerprint": "chrome",
+                "协议类型": "vless",
+                "传输协议": "xhttp",
+                "跳过证书验证": false,
+                "连接复用": {
+                    "启用": false
+                },
+                "SS": {
+                    "TLS": false,
+                    "加密方式": "aes-128-gcm"
+                }
+            }
+        }
+    ],
+    "节点配置条件": [
+        {
+            "必要条件": {
+                "自定义域": true
+            },
+            "适配节点配置id": [
+                1,
+                3,
+                8
+            ]
+        },
+        {
+            "必要条件": {
+                "自定义域": false
+            },
+            "适配节点配置id": [
+                2,
+                4,
+                8
+            ]
+        },
+        {
+            "必要条件": {
+                "自定义域": false,
+                "Worker": true
+            },
+            "适配节点配置id": [
+                5,
+                7,
+                10
+            ]
+        },
+        {
+            "必要条件": {
+                "自定义域": true,
+                "Worker": true,
+                "gRPC": true
+            },
+            "适配节点配置id": [
+                6,
+                9
+            ]
+        }
+    ]
+}
