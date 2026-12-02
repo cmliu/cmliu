@@ -182,46 +182,6 @@
             }
         },
         {
-            "id": 7,
-            "name": "VLESS + XHTTP + ECH + H2 + 连接复用",
-            "特点描述": "高性能连接复用",
-            "主观评分": {
-                "速度": 4.5,
-                "稳定": 3,
-                "兼容": 2,
-                "安全": 4.5
-            },
-            "标签": [
-                "VLESS",
-                "XHTTP",
-                "H2",
-                "连接复用"
-            ],
-            "config": {
-                "ALPN": "h2",
-                "ECH": true,
-                "Fingerprint": "chrome",
-                "协议类型": "vless",
-                "传输协议": "xhttp",
-                "跳过证书验证": false,
-                "连接复用": {
-                    "xmux": {
-                        "maxConnections": 0,
-                        "maxConcurrency": "16-32",
-                        "cMaxReuseTimes": 0,
-                        "hMaxRequestTimes": "600-900",
-                        "hMaxReusableSecs": "900-1500",
-                        "hKeepAlivePeriod": 0
-                    },
-                    "启用": true
-                },
-                "SS": {
-                    "TLS": false,
-                    "加密方式": "aes-128-gcm"
-                }
-            }
-        },
-        {
             "id": 8,
             "name": "VLESS + XHTTP + H3 + 连接复用",
             "特点描述": "UDP协议，无阻断，但是不兼容反代IP，目前只支持CF官方IP",
@@ -354,7 +314,6 @@
             },
             "适配节点配置id": [
                 5,
-                7,
                 10
             ]
         },
