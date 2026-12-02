@@ -166,11 +166,11 @@
                 "跳过证书验证": false,
                 "连接复用": {
                     "xmux": {
-                        "maxConnections": 4,
-                        "maxConcurrency": 0,
+                        "maxConnections": 0,
+                        "maxConcurrency": "16-32",
                         "cMaxReuseTimes": 0,
-                        "hMaxRequestTimes": 0,
-                        "hMaxReusableSecs": 3600,
+                        "hMaxRequestTimes": "600-900",
+                        "hMaxReusableSecs": "900-1500",
                         "hKeepAlivePeriod": 0
                     },
                     "启用": true
@@ -206,11 +206,11 @@
                 "跳过证书验证": false,
                 "连接复用": {
                     "xmux": {
-                        "maxConnections": 4,
-                        "maxConcurrency": 0,
+                        "maxConnections": 0,
+                        "maxConcurrency": "16-32",
                         "cMaxReuseTimes": 0,
-                        "hMaxRequestTimes": 0,
-                        "hMaxReusableSecs": 3600,
+                        "hMaxRequestTimes": "600-900",
+                        "hMaxReusableSecs": "900-1500",
                         "hKeepAlivePeriod": 0
                     },
                     "启用": true
