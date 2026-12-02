@@ -250,8 +250,8 @@
                         "maxConnections": 4,
                         "maxConcurrency": 0,
                         "cMaxReuseTimes": 0,
-                        "hMaxRequestTimes": 0,
-                        "hMaxReusableSecs": 3600,
+                        "hMaxRequestTimes": "500-800",
+                        "hMaxReusableSecs": "1200-1800",
                         "hKeepAlivePeriod": 0
                     },
                     "启用": true
