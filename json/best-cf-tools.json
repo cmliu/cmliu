@@ -100,6 +100,32 @@
       "stats_updated_at": "2026-12-06T22:32:15Z"
     },
     {
+      "id": "cloudflarebestip",
+      "name": "CloudflareBestIP",
+      "author": "sinspired",
+      "url": "https://github.com/sinspired/CloudflareBestIP",
+      "stars": 69,
+      "forks": 26,
+      "description": "基于 Go 与 Wails 的跨平台 Cloudflare CDN IP 与 ProxyIP 检测筛选工具，支持延迟与下载测速、机房与 ASN 识别、Worker ProxyIP 校验，并可用 Mihomo 对 EdgeTunnel 节点做真实代理验证，提供桌面 GUI、CLI 与 Android/iOS 客户端",
+      "platforms": [
+        "win-amd64",
+        "win-arm64",
+        "macos-amd64",
+        "macos-arm64",
+        "linux-amd64",
+        "linux-arm64",
+        "android-arm64",
+        "android-x86_64",
+        "android-universal",
+        "ios-arm64"
+      ],
+      "ui": [
+        "gui",
+        "cli"
+      ],
+      "stats_updated_at": "2026-12-09T10:43:55Z"
+    },
+    {
       "id": "guanfang-youxuan",
       "name": "guanfang-youxuan",
       "author": "liyanan2016-stack",
