@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Microsoft YaHei", system-ui, sans-serif;
+    background: linear-gradient(135deg, #1e2a3a, #2c3e50);
+    color: #ecf0f1;
+}
+
+.container {
+    text-align: center;
+    padding: 40px;
+}
+
+h1 {
+    margin-bottom: 8px;
+    font-size: 32px;
+}
+
+.container > p {
+    opacity: 0.7;
+    margin-bottom: 32px;
+}
+
+.counter-card {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    padding: 32px 48px;
+    backdrop-filter: blur(6px);
+}
+
+#count {
+    display: block;
+    font-size: 56px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.btn-group {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+button {
+    padding: 10px 28px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.1s, opacity 0.2s;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+#btn-add {
+    background: #e74c3c;
+    color: #fff;
+}
+
+#btn-reset {
+    background: #34495e;
+    color: #ecf0f1;
+}
+
+.log {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #7fd7a8;
+    min-height: 20px;
+}
